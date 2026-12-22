@@ -1,0 +1,15 @@
+torch==2.8.0
+numpy==1.23.5
+pandas==2.3.3
+scipy==1.10.1
+scikit-learn==1.2.2
+matplotlib==3.9.4
+tqdm==4.65.0
+transformers>=4.45,<5
+modelscope
+accelerate
+sentencepiece
+# SSSD-ECG baseline (sssd_eval.py)
+einops
+opt_einsum==3.3.0
+pyyaml

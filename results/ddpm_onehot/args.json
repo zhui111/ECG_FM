@@ -1,0 +1,14 @@
+{
+ "method": "ddpm",
+ "cond": "onehot",
+ "name": "ddpm_onehot",
+ "steps": 100000,
+ "bs": 256,
+ "lr": 0.0002,
+ "p_drop": 0.1,
+ "hidden": 384,
+ "depth": 12,
+ "seed": 0,
+ "cond_dim": 71,
+ "params_M": 32.768902
+}

@@ -1,0 +1,31 @@
+CUDA extension for cauchy multiplication not found. Install by going to extensions/cauchy/ and running `python setup.py install`. This should speed up end-to-end training by 10-50%
+Falling back on slow Cauchy kernel. Install at least one of pykeops or the CUDA extension for efficiency.
+begin sampling, total number of reverse steps = 200
+400/2203 1329s
+begin sampling, total number of reverse steps = 200
+800/2203 3239s
+begin sampling, total number of reverse steps = 200
+1200/2203 4199s
+begin sampling, total number of reverse steps = 200
+1600/2203 5158s
+begin sampling, total number of reverse steps = 200
+2000/2203 6118s
+begin sampling, total number of reverse steps = 200
+2203/2203 6576s
+gen std (mV): [0.111 0.138 0.106 0.114 0.084 0.11  0.135 0.185 0.179 0.191 0.193 0.163]
+real std (mV): [0.156 0.166 0.168 0.138 0.139 0.147 0.234 0.342 0.335 0.299 0.274 0.259]
+{
+ "auroc": 0.8832352877576637,
+ "f1": 0.5730404117549255,
+ "fid": 305.55750137300026,
+ "ms_per_sample": 2985.1066468793374,
+ "aucs": [
+  0.9345861841466315,
+  0.9188295249054743,
+  0.8900471182736959,
+  0.8573614104511889,
+  0.8153522010113285
+ ],
+ "n": 2203,
+ "steps": 200
+}

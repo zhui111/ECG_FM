@@ -1,0 +1,4 @@
+default_s200_w1.0 {'w': 1.0, 'consist_auc': 0.8933, 'consist_f1': 0.6687, 'fid': 105.0152, 'ms_per_sample': 31.9194, 'real_auc': 0.914}
+default_s200_w2.0 {'w': 2.0, 'consist_auc': 0.9666, 'consist_f1': 0.8397, 'fid': 125.8066, 'ms_per_sample': 83.2374, 'real_auc': 0.914}
+default_s200_w1.0 {'w': 1.0, 'consist_auc': 0.8395, 'consist_f1': 0.5948, 'fid': 102.075, 'ms_per_sample': 42.7635, 'real_auc': 0.914}
+default_s200_w2.0 {'w': 2.0, 'consist_auc': 0.9358, 'consist_f1': 0.7663, 'fid': 117.4916, 'ms_per_sample': 86.5534, 'real_auc': 0.914}
