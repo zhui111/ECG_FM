@@ -1,5 +1,5 @@
 """1D ResNet ECG classifier trained on real training folds.
-Used to evaluate generated ECGs: diagnostic consistency and FID features.
+Used to evaluate generated ECGs: diagnostic consistency and pooled features for FRD.
 python classifier.py --label super --name clf_super_real"""
 import argparse
 import json

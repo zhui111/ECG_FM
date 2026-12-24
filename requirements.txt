@@ -13,3 +13,5 @@ sentencepiece
 einops
 opt_einsum==3.3.0
 pyyaml
+# Optional appendix DTW metrics (Python 3.9, NumPy 1.23)
+numba==0.56.4
